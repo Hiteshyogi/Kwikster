@@ -1,0 +1,768 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .navbar{
+      background: linear-gradient(to right, #00c6ff, #7d2ae8);
+    }
+    
+    /*2 Hero Section */
+
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 100px 8%;
+      background: linear-gradient(to right, #00c6ff, #7d2ae8);
+      color: #fff;
+    }
+    .hero-text h1 {
+  font-size: 2.5rem;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  margin: 15px 0;
+}
+.hero .btn {
+  padding: 10px 25px;
+  font-size: 1rem;
+}
+.hero-text {
+      flex: 1;
+      min-width: 300px;
+      margin-right: 30px;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #f1f1f1;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    .hero-text .btn {
+      background: #6c47ff;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      animation: zoomIn 1.5s ease-in-out;
+    }
+
+    .hero-img {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+      animation: fadeInRight 1.5s ease-in-out;
+    }
+
+    .hero-img img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+    }
+    .hero {
+  padding-top: 100px; /* Navbar की height से ज्यादा दें */
+}
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 80px; /* Mobile पर थोड़ा कम */
+  }
+}
+
+/* Hero Text */
+.hero-text h1 {
+  font-size: 2.5rem; 
+  line-height: 1.3;
+}
+.hero-text p {
+  font-size: 1.1rem;
+}
+
+/* Button with gradient */
+.btn-gradient {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: #fff;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0, 123, 255, 0.3);
+}
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #0056b3, #0099cc);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.4);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 1.8rem;  /* Smaller font for mobile */
+  }
+  .hero-text p {
+    font-size: 1rem;
+  }
+  .hero-img img {
+    margin-top: 15px;  /* Gap between text & image */
+  }
+}
+
+
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Center navbar links */
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    /* Hover effect with gradient underline */
+    .nav-link {
+      position: relative;
+      color: #fff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, #0a82a3, #e5dbf3);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.4s ease-in-out;
+      border-radius: 2px;
+    }
+
+    .nav-link:hover {
+      color: #00c6ff !important;
+    }
+
+    .nav-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+
+
+ /*3. Branding Section  */
+
+
+
+  body {
+      font-family: Arial, sans-serif;
+      background: #f8f8fb;
+    }
+
+    .branding-section {
+      padding: 60px 8%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .branding-images {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+      animation: fadeInLeft 1.2s ease-in-out;
+    }
+
+    .branding-images img {
+      max-width: 100%;
+      height: auto;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-radius: 10px;
+    }
+
+    .branding-images img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .branding-text {
+      flex: 1;
+      min-width: 300px;
+      animation: fadeInRight 1.2s ease-in-out;
+    }
+
+    .branding-text h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .branding-text p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .form-control {
+      border-radius: 6px;
+      box-shadow: none;
+      border: 1px solid #ddd;
+    }
+
+    .btn-custom {
+      background: linear-gradient(90deg, #6c47ff, #8e63ff);
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-custom:hover {
+      background: linear-gradient(90deg, #8e63ff, #6c47ff);
+      transform: scale(1.05);
+    }
+
+    /* Custom Button Styling */
+.btn-custom {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: #fff;
+  padding: 12px 0;       /* height match with input */
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.btn-custom:hover {
+  background: linear-gradient(135deg, #0056b3, #0099cc);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+}
+
+/* Input field spacing */
+.form-control {
+  height: 48px;          /* match with button height */
+  font-size: 1rem;
+}
+
+
+/* ✅ Box Shadow Remove */
+.branding-section .form-control,
+.branding-section .btn {
+  box-shadow: none !important;
+}
+
+/* ✅ Desktop/Laptop Styling */
+.branding-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+.branding-section p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* 📱 Tablet & Mobile (< 768px) */
+@media (max-width: 768px) {
+  .branding-section {
+    text-align: center; /* मोबाइल पर center align */
+    padding: 40px 20px;
+  }
+
+  .branding-section h2 {
+    font-size: 1.6rem;
+    line-height: 1.4;
+  }
+
+  .branding-section p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+
+  /* Image spacing mobile पर */
+  .branding-images img {
+    max-width: 80%; 
+    margin-bottom: 20px;
+  }
+
+  /* Form stacking mobile पर */
+  .branding-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .branding-section form .form-control {
+    width: 100%;
+  }
+
+  .branding-section form .btn {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+/* 📲 Extra Small Devices (< 480px) */
+@media (max-width: 480px) {
+  .branding-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .branding-section p {
+    font-size: 0.9rem;
+  }
+
+  .branding-images img {
+    max-width: 90%;
+  }
+}
+
+/* ✅ Hover Effect Remove */
+.branding-images img,
+.gallery-images img {
+  transition: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* अगर कहीं hover-scale class use की है तो उसे override करें */
+.hover-scale:hover {
+  transform: none !important;
+}
+
+
+
+
+    /* Animations */
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+
+.text-gradient {
+  background: linear-gradient(45deg, #d63384, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gradient {
+  background: linear-gradient(45deg, #d63384, #6610f2);
+  color: #fff;
+  border: none;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
+.floating-card {
+  width: 220px;
+  animation: floatUpDown 3s ease-in-out infinite;
+}
+
+@keyframes floatUpDown {
+  0% { transform: translateY(-10px); }
+  50% { transform: translateY(10px); }
+  100% { transform: translateY(-10px); }
+}
+
+.text-gradient {
+  background: linear-gradient(45deg, #d63384, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gradient {
+  background: linear-gradient(45deg, #d63384, #6610f2);
+  color: #fff;
+  border: none;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 1.8rem;
+    line-height: 1.4;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-text ul li {
+    font-size: 0.9rem;
+  }
+
+  .hero .btn {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+
+  .hero-img img {
+    max-width: 90%;
+    margin-top: 1.5rem;
+  }
+}
+
+
+
+/*  feature  */
+
+
+  .feature-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+  }
+  .feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+  .feature-card .icon i {
+    color: #6c63ff;
+  }
+
+  /* Responsive Adjustments */
+  @media (max-width: 767px) {
+    .feature-card {
+      padding: 2rem 1.2rem;
+    }
+  }
+
+
+
+
+
+/* Smooth fade-up animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-up {
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeUp 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* Icon box style */
+.icon-box {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ff6ec7, #ff9a44);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 20px;
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: 0 5px 15px rgba(255, 110, 199, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.icon-box:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(255, 110, 199, 0.6);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /*5. create section  */
+
+
+     body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+
+    .create-section {
+      padding: 80px 8%;
+      background: #fafafa;
+    }
+
+    .create-section h2 {
+      font-size: 34px;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: translateY(-30px);
+      transition: all 0.8s ease;
+    }
+
+    .create-section p.subtitle {
+      text-align: center;
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 50px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    /* Feature Boxes */
+    .feature-box {
+      margin-bottom: 25px;
+      padding: 15px;
+      border-left: 4px solid transparent;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: all 0.4s ease;
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+
+    .feature-box:hover {
+      border-left: 4px solid #7d2ae8;
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 8px 20px rgba(125,42,232,0.2);
+    }
+
+    .feature-box h6 {
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 14px;
+      margin-bottom: 6px;
+      background: linear-gradient(90deg, #00c6ff, #7d2ae8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .feature-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .feature-box a {
+      color: #7d2ae8;
+      font-weight: bold;
+      text-decoration: none;
+      position: relative;
+    }
+
+    .feature-box a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #bacfd4, #7d2ae8);
+      transform: scaleX(0);
+      transition: transform 0.4s ease-in-out;
+      transform-origin: right;
+    }
+
+    .feature-box a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Image */
+    .image-box img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+      opacity: 0;
+      transform: translateX(40px);
+      transition: all 0.8s ease;
+    }
+
+    .image-box img:hover {
+      transform: scale(1.05) rotate(-1deg);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    /* Reveal animation when in view */
+    .reveal {
+      opacity: 1 !important;
+      transform: translate(0,0) !important;
+    }
+
+
+
+/* 10 Get up and running in minutes. */
+
+
+
+.hero-section {
+  text-align: center;
+  padding: 80px 20px; /* desktop spacing */
+  background: #f8f9fa;
+}
+
+.hero-section h1 {
+  font-size: 3rem;  /* desktop font size */
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.hero-section .btn-white {
+  background: #fff;
+  border: 2px solid #000;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.hero-section .btn-white:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* 📱 Mobile Devices */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 50px 15px; /* कम padding */
+  }
+
+  .hero-section h1 {
+    font-size: 2rem; /* mobile पर छोटा font */
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .hero-section .btn-white {
+    padding: 10px 22px;
+    font-size: 0.95rem;
+  }
+}
+
+/* 📲 Extra Small Devices (mobile < 480px) */
+@media (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-section p {
+    font-size: 0.9rem;
+  }
+
+  .hero-section .btn-white {
+    width: 100%; /* full width button */
+    padding: 12px;
+  }
+}
+
+
+
+
+/*11. footer */
+
+
+
+.footer {
+  background: #0d0d0d;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #00c6ff;
+  transform: translateX(5px);
+}
+
+.footer p {
+  color: #999;
+}
+
+
+
+
+

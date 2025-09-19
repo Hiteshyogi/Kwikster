@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campaign Monitor Clone</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="Img/mail.png" type="image/x-icon" />
+  </head>
+  <body>
+    <!--1. Responsive Bootstrap Navbar (Fixed) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 fixed-top">
+      <a class="navbar-brand" href="index.html">
+        <img src="Img/logo.png" alt="Logo" height="35" />
+      </a>
+
+      <!-- Toggle button -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 border border-1 rounded-3 gap-4">
+           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Features.html">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="Pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+        </ul>
+
+        <ul class="navbar-nav">
+         
+           <li class="nav-item border border-1 rounded-3"><a class="nav-link" href="Login.html">Log in</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!--2. Hero Section -->
+    <section class="hero py-5 mt-5">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- Left Text -->
+          <div class="col-lg-6 col-md-12 text-md-start text-center">
+            <div class="hero-text">
+              <h1 class="fw-bold display-5">
+                Your email is Marketing Landing Page
+              </h1>
+              <p class="text-muted mt-3">
+                Building an email? Don’t start from scratch. Create beautiful
+                campaigns fast with customizable templates.
+              </p>
+              <button class="btn btn-gradient mt-3">
+                 View all templates
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Image -->
+          <div class="col-lg-6 col-md-12 text-center">
+            <div class="hero-img">
+              <img
+                src="Img/img01.png"
+                alt="Email Templates"
+                class="img-fluid rounded shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--3. Branding Section -->
+
+<section class="branding-section py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      
+      <!-- Left Image -->
+      <div class="col-lg-6 text-center">
+        <div class="branding-images">
+          <img
+            src="Img/brandsection.png"
+            alt="Branding Templates"
+            class="img-fluid rounded-4 shadow-lg"
+          />
+        </div>
+      </div>
+
+      <!-- Right Text -->
+      <div class="col-lg-6">
+        <div class="branding-text">
+          <h2 class="fw-bold gradient-text mb-3">
+            Your branding goes great with our sends
+          </h2>
+          <p class="text-muted fs-5 mb-4">
+            Add your URL below for a custom template. We'll create a design
+            with your logo, colors, and type.
+          </p>
+
+          <!-- Form -->
+          <form class="row g-2">
+            <!-- Input -->
+            <div class="col-12 col-md-9">
+              <input
+                type="text"
+                class="form-control modern-input"
+                placeholder="Enter your website URL"
+              />
+            </div>
+
+            <!-- Button -->
+            <div class="col-12 col-md-3">
+              <button type="submit" class="btn btn-custom w-100">
+                Search
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* Section Background */
+.branding-section {
+  background: linear-gradient(135deg, #f8faff, #ffffff);
+  border-radius: 20px;
+}
+
+/* Gradient Heading */
+.gradient-text {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Input Styles */
+.modern-input {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+.modern-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.25rem rgba(0,123,255,0.15);
+}
+
+/* Custom Button */
+.btn-custom {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+.btn-custom:hover {
+  background: linear-gradient(90deg, #6610f2, #007bff);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Image Hover Effect */
+.branding-images img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.branding-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .gradient-text {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+  .branding-text p {
+    text-align: center;
+  }
+  .branding-text form {
+    text-align: center;
+  }
+}
+</style>
+
+
+
+    
+  <!-- Features Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 text-center">
+        
+        <!-- Card 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card h-100">
+            <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+            <h5 class="fw-bold">Trusted Leader in Bulk Email</h5>
+            <p>Email Marketing Service Provider trusted by users from India, US, UK, Europe, Gulf countries, etc.</p>
+            <button class="feature-btn">Take Tour</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card h-100">
+            <div class="feature-icon"><i class="fas fa-tags"></i></div>
+            <h5 class="fw-bold">Plans for Any Budget</h5>
+            <p>Whether you're a business with small list or sending lakhs of emails, we have flexible plans.</p>
+            <button class="feature-btn">Pricing Plans</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-4 col-md-6 mx-auto">
+          <div class="feature-card h-100">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <h5 class="fw-bold">Profitable Reseller Solution</h5>
+            <p>Start your own bulk email reseller service with our profitable and flexible reseller plans.</p>
+            <button class="feature-btn">Reseller Plans</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Section -->
+  <section class="why-section text-center">
+    <div class="container">
+      <h3>Why Business Owners Choose Mail Marketer?</h3>
+      <p>
+        Mail Marketer is a trusted Do-It-Yourself email marketing service used by over 10,000+ businesses 
+        to send email campaigns, bulk emails, newsletters, and mass emails — without installing software 
+        or configuring servers.
+      </p>
+      <button class="signup-btn">Simply Choose a Plan & Sign Up</button>
+    </div>
+  </section>
+
+
+    <style>
+    /* Card hover effect */
+    .feature-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+      border-radius: 15px;
+      padding: 30px 20px;
+      background: #fff;
+    }
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-icon {
+      font-size: 45px;
+      color: #f8b400;
+      margin-bottom: 15px;
+    }
+
+    .feature-btn {
+      background: #f8b400;
+      border: none;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .feature-btn:hover {
+      background: #e0a200;
+      color: #fff;
+    }
+
+    /* Why Choose Section */
+    .why-section {
+      background: #f9f9f9;
+      padding: 60px 20px;
+      border-radius: 10px;
+    }
+
+    .why-section h3 {
+      font-weight: 700;
+      color: #2d4a7c;
+      margin-bottom: 20px;
+    }
+
+    .why-section p {
+      color: #555;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .signup-btn {
+      background: #2d77d1;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 20px;
+      color: #fff;
+    }
+    .signup-btn:hover {
+      background: #1f5ca5;
+    }
+  </style>
+
+
+    <!--4. Template Section -->
+ <section class="template-section text-center">
+  <h2>You can start now.</h2>
+  <p>
+    With premade templates, you can become an email marketer by tomorrow
+    morning.
+  </p>
+
+  <!-- Buttons -->
+  <div class="mb-5 d-flex flex-column flex-sm-row justify-content-center gap-3">
+    <button class="btn btn-custom">Build a template</button>
+    <button class="btn btn-outline-custom">View all templates</button>
+  </div>
+
+  <!-- Cards Row -->
+  <div class="row g-4 justify-content-center">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img02.jpg" alt="Template 1" class="img-fluid" />
+        <div class="card-body">
+          <h6>Welcome To The Community</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img13.jpg" alt="Template 2" class="img-fluid" />
+        <div class="card-body">
+          <h6>Flash Sale</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img05.jpg" alt="Template 3" class="img-fluid" />
+        <div class="card-body">
+          <h6>New Location Added</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img12.jpg" alt="Template 4" class="img-fluid" />
+        <div class="card-body">
+          <h6>Today's Top Stories</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img11.jpg" alt="Template 5" class="img-fluid" />
+        <div class="card-body">
+          <h6>Top News Of The Week</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img10.jpg" alt="Template 6" class="img-fluid" />
+        <div class="card-body">
+          <h6>VIP Subscriber News</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img09.jpg" alt="Template 7" class="img-fluid" />
+        <div class="card-body">
+          <h6>News Special Topic</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="template-card">
+        <img src="Img/img08.jpg" alt="Template 8" class="img-fluid" />
+        <div class="card-body">
+          <h6>Alumnidonation</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!--5. Create Section -->
+    <section class="create-section">
+      <h2 class="reveal-on-scroll">Email Marketing Landing Page</h2>
+      <p class="subtitle reveal-on-scroll">
+        Our drag-and-drop builder simplifies emailing, from the initial build to
+        the final send.
+      </p>
+
+      <div class="row align-items-center">
+        <!-- Left Features -->
+        <div class="col-md-6">
+          <div class="feature-box reveal-on-scroll">
+            <h6>EASE OF USE</h6>
+            <p>
+              Build and send in minutes with the
+              <a href="#">drag-and-drop email builder</a>—no coding required.
+            </p>
+          </div>
+          <div class="feature-box reveal-on-scroll">
+            <h6>COMPLETE CUSTOMIZATION</h6>
+            <p>
+              Customize existing templates, or code your own HTML with our
+              powerful tools.
+            </p>
+          </div>
+          <div class="feature-box reveal-on-scroll">
+            <h6>MOBILE OPTIMIZATION</h6>
+            <p>
+              Send beautiful emails on desktop and mobile with our responsive
+              templates.
+            </p>
+          </div>
+          <div class="feature-box reveal-on-scroll">
+            <h6>TEAM MANAGEMENT</h6>
+            <p>
+              Lock template sections for your team, ensuring consistent branding
+              and purpose.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-md-6 text-center image-box">
+          <img
+            src="Img/main section img.jpg"
+            alt="Create Section"
+            class="reveal-on-scroll"
+          />
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Scroll reveal effect
+      const reveals = document.querySelectorAll(".reveal-on-scroll");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal");
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      reveals.forEach((el) => observer.observe(el));
+    </script>
+
+    <!--6. Free Images Templates -->
+
+  <section class="email-marketing-section container py-5">
+  <div class="row align-items-center gy-5 gx-lg-5">
+    
+    <!-- Left Content -->
+    <div class="col-12 col-md-6 order-2 order-md-1 text-center text-md-start reveal-on-scroll">
+      <span class="badge bg-primary-subtle text-primary px-3 py-1 rounded-pill">
+        EMAIL MARKETING
+      </span>
+
+      <h6 class="mt-3 text-uppercase text-muted">Grow your Business</h6>
+      <h2 class="fw-bold mt-2 lh-base">Powerful Email Marketing Tools</h2>
+
+      <p class="text-muted mt-3">
+        Create, send, and analyze stunning email campaigns in minutes. With
+        ready-to-use templates and advanced automation, reach your audience
+        like never before.
+      </p>
+
+      <button class="btn-custom mt-3">Start for Free</button>
+    </div>
+
+    <!-- Right Image -->
+    <div class="col-12 col-md-6 order-1 order-md-2 text-center gallery-images reveal-on-scroll">
+      <img
+        src="Img/mailclick.jpg"
+        alt="Email Marketing"
+        class="img-fluid rounded shadow-lg hover-scale"
+      />
+    </div>
+
+  </div>
+</section>
+
+
+    <!--7. Email Marketing Section -->
+  <section class="email-marketing py-5">
+  <div class="container">
+    <div class="row align-items-center gy-5 gx-lg-5">
+      
+      <!-- Left Image -->
+      <div
+        class="col-12 col-lg-6 text-center order-1 order-lg-1"
+        data-aos="fade-right"
+        data-aos-duration="1000"
+      >
+        <img
+          src="Img/business img.jpg"
+          alt="Email Marketing"
+          class="img-fluid rounded shadow-lg hover-scale"
+        />
+      </div>
+
+      <!-- Right Content -->
+      <div
+        class="col-12 col-lg-6 text-center text-lg-start order-2 order-lg-2"
+        data-aos="fade-left"
+        data-aos-duration="1000"
+      >
+        <span
+          class="badge bg-primary-subtle text-primary px-3 py-1 rounded-pill"
+          >EMAIL MARKETING</span
+        >
+
+        <h2 class="fw-bold mt-3 lh-base">
+          Grow your business with <br />
+          powerful Email Marketing
+        </h2>
+
+        <p class="text-muted mt-3">
+          Reach your audience with personalized campaigns, beautiful
+          templates, and advanced automation tools that make your emails
+          stand out.
+        </p>
+
+        <ul class="list-unstyled mt-3">
+          <li class="d-flex align-items-center justify-content-center justify-content-lg-start mb-2">
+            <span class="text-success me-2">✔</span> Build and grow your subscribers easily
+          </li>
+          <li class="d-flex align-items-center justify-content-center justify-content-lg-start mb-2">
+            <span class="text-success me-2">✔</span> Send targeted, personalized campaigns
+          </li>
+          <li class="d-flex align-items-center justify-content-center justify-content-lg-start">
+            <span class="text-success me-2">✔</span> Track performance with real-time analytics
+          </li>
+        </ul>
+
+        <a href="#" class="btn btn-primary mt-4 px-4 py-2 shadow-sm">
+          Start Email Marketing
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!--8. counter -->
+
+  <section class="countdown-section text-center py-5">
+  <div class="container">
+    <h2 class="fw-bold mb-3">
+      Make every second count with
+      <span class="text-primary">Countdown Timer</span>.
+    </h2>
+    <p class="text-muted mb-4">Create urgency in your emails with a deadline.</p>
+
+    <!-- Countdown -->
+    <div class="countdown-timer d-flex flex-wrap justify-content-center gap-3 mb-4" id="countdown">
+      <div class="time-box p-3 shadow rounded text-center">
+        <h2 id="days" class="mb-1">00</h2>
+        <p class="mb-0">Days</p>
+      </div>
+      <div class="time-box p-3 shadow rounded text-center">
+        <h2 id="hours" class="mb-1">00</h2>
+        <p class="mb-0">Hours</p>
+      </div>
+      <div class="time-box p-3 shadow rounded text-center">
+        <h2 id="minutes" class="mb-1">00</h2>
+        <p class="mb-0">Minutes</p>
+      </div>
+      <div class="time-box p-3 shadow rounded text-center">
+        <h2 id="seconds" class="mb-1">00</h2>
+        <p class="mb-0">Seconds</p>
+      </div>
+    </div>
+
+    <button class="btn btn-primary px-4 py-2">Purchase your pass</button>
+  </div>
+</section>
+
+<script>
+  // Countdown Script
+  const countdown = () => {
+    const endDate = new Date("Dec 31, 2025 23:59:59").getTime();
+    const now = new Date().getTime();
+    const diff = endDate - now;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+  };
+
+  setInterval(countdown, 1000);
+</script>
+
+    <!--9 icon section -->
+
+ <section class="icon-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Box 1 -->
+      <div class="col-12 col-md-4">
+        <div class="icon-box text-center p-3">
+          <img src="Img/Clock.png" alt="Icon 1" class="mb-3 icon-img" />
+          <h6 class="fw-bold">Beat the clock<br />with drag and drop</h6>
+          <p class="gradient-text">
+            Insert elements like Countdown Timer<br />
+            with just a click, no coding or embeds<br />
+            needed.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="col-12 col-md-4">
+        <div class="icon-box text-center p-3">
+          <img src="Img/Diamond.png" alt="Icon 2" class="mb-3 icon-img" />
+          <h6 class="fw-bold">Make every moment<br />dynamic</h6>
+          <p class="gradient-text">
+            Countdown Timer updates with each<br />
+            open. The deal may expire but your<br />
+            email won’t.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="col-12 col-md-4">
+        <div class="icon-box text-center p-3">
+          <img src="Img/Design.png" alt="Icon 3" class="mb-3 icon-img" />
+          <h6 class="fw-bold">Design emails your way,<br />always</h6>
+          <p class="gradient-text">
+            Complement any branding with the<br />
+            simple elegance of both light and dark<br />
+            versions.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Paragraph + Button -->
+    <div class="text-center mt-5">
+      <p class="gradient-text mb-4">
+        Experience it for yourself. Get a demo to explore Countdown Timer,<br />
+        available for Premier and Essentials plans.
+      </p>
+      <button class="btn-gradient px-4 py-2">Get started</button>
+    </div>
+  </div>
+</section>
+
+
+    <!--10 Get up and running in minutes. -->
+    <div class="hero-section">
+      <h1 class="hover-text">
+        Get up and running in <br />
+        minutes.
+      </h1>
+      <p class="hover-text">
+        Our powerful, easy-to-use marketing tools can help your<br />
+        business take off.
+      </p>
+      <button class="btn-white">Sign up for free</button>
+    </div>
+
+    <!--11. footer -->
+
+    <footer class="footer bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <!-- Logo -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <img src="Img/logo.png" alt="Logo" height="40" />
+            <p class="mt-3 small text-muted">
+              © 2025 Your Company. All rights reserved.
+            </p>
+          </div>
+
+          <!-- Product Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Product</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Features</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Integrations</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >API</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Email Templates</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Email Marketing Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Email Marketing</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Agencies</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Retail</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Nonprofit</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Entertainment</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Publishing</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Technology</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Travel</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Get Started Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Get Started</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Customers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Resources</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Email Academy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Support</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="col-6 col-md-3 mb-4">
+            <h5 class="fw-bold">Company</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Leadership</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Trust Center</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >In the news</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Sitemap</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Modern Slavery Statement</a
+                >
+              </li>
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

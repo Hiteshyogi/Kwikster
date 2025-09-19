@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Login.css">
+    <link rel="shortcut icon" href="Img/mail.png" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+  <body>
+   
+     <!--1. Responsive Bootstrap Navbar (Fixed) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 fixed-top">
+      <a class="navbar-brand" href="index.html">
+        <img src="Img/logo.png" alt="Logo" height="35" />
+      </a>
+
+      <!-- Toggle button -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 border border-1 rounded-3 gap-4">
+               <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Features.html">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="Pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+        
+        </ul>
+
+        <ul class="navbar-nav">
+          <li class="nav-item border border-1 rounded-3"><a class="nav-link" href="Login.html">Log in</a></li>
+        </ul>
+      </div>
+    </nav>
+
+
+
+<!--2. Hero Section -->
+<section class="hero py-5 mt-5">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      
+      <!-- Left Text -->
+      <div class="col-lg-6 col-md-12 text-center text-md-start">
+        <div class="hero-text">
+          <h1 class="fw-bold display-5 mb-3">
+            Smart <span class="text-gradient">Login Page </span></br> Email Marketing
+          </h1>
+          <p class="text-muted mb-4">
+             <span>
+                Kwikster Innovative Optimisations Pvt. Ltd<br>
+                21/284, Kaveri Path, Sector 21,<br>
+                Mansarovar, Jaipur, Rajasthan 302020
+              </span>
+          </p>
+
+          <!-- Feature Highlights -->
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-center justify-content-center justify-content-md-start mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              Drag & Drop Email Builder
+            </li>
+          </ul>
+
+          <!-- CTA Buttons -->
+          <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-md-start">
+            <button class="btn btn-gradient px-4 py-2">View All Templates</button>
+            <button class="btn btn-outline-dark px-4 py-2">Start Free Trial</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="col-lg-6 col-md-12 text-center">
+        <div class="hero-img position-relative">
+          <img
+            src="Img/login.jpg"
+            alt="Email Templates"
+            class="img-fluid rounded shadow-lg"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="login-section d-flex align-items-center justify-content-center py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-5 col-md-7 col-sm-10">
+        <div class="login-card shadow-lg rounded p-4">
+
+          <!-- Title -->
+          <div class="text-center mb-4">
+            <h2 class="fw-bold">Log In</h2>
+            <p class="text-muted small">Access your email marketing dashboard</p>
+          </div>
+
+          <!-- Login Form -->
+          <form>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="password" class="form-label fw-semibold">Password</label>
+              <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <input type="checkbox" id="rememberMe">
+                <label for="rememberMe" class="small text-muted">Remember Me</label>
+              </div>
+              <a href="#" class="small text-primary">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-gradient w-100">Log In</button>
+          </form>
+
+          <!-- Divider -->
+          <div class="text-center my-3">
+            <span class="text-muted">or</span>
+          </div>
+
+          <!-- Social Login -->
+      <!-- Font Awesome CDN जोड़ें (Head में डालना होगा) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<div class="d-flex justify-content-center gap-3">
+  <!-- Google Button -->
+  <a href="https://www.google.com/" class="btn social-btn google-btn w-50">
+    <i class="fab fa-google me-2"></i> Google
+  </a>
+
+  <!-- Facebook Button -->
+  <a href="https://www.facebook.com/" class="btn social-btn facebook-btn w-50">
+    <i class="fab fa-facebook-f me-2"></i> Facebook
+  </a>
+</div>
+
+<style>
+/* Common Social Button Styles */
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  font-weight: 600;
+  border-radius: 8px;
+  color: #fff;
+  transition: all 0.4s ease;
+  text-decoration: none;
+  border: none;
+}
+
+/* Google Button */
+.google-btn {
+  background: linear-gradient(45deg, #ea4335, #fbbc05);
+}
+.google-btn:hover {
+  background: linear-gradient(45deg, #fbbc05, #ea4335);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0px 6px 20px rgba(234, 67, 53, 0.4);
+}
+
+/* Facebook Button */
+.facebook-btn {
+  background: linear-gradient(45deg, #3b5998, #1877f2);
+}
+.facebook-btn:hover {
+  background: linear-gradient(45deg, #1877f2, #3b5998);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0px 6px 20px rgba(24, 119, 242, 0.4);
+}
+</style>
+
+
+          <!-- Sign Up Link -->
+          <div class="text-center mt-4">
+            <p class="small mb-0">Don’t have an account? 
+              <a href="#" class="text-primary fw-semibold">Sign Up</a>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* Login Card */
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Gradient Button */
+.btn-gradient {
+  background: linear-gradient(135deg, #4f8cff, #6ecbff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #3c6fe0, #57b8ff);
+}
+
+/* Form Fields */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-card {
+    padding: 1.5rem;
+  }
+  .login-card h2 {
+    font-size: 1.6rem;
+  }
+  .btn-gradient {
+    font-size: 0.95rem;
+  }
+}
+</style>
+
+
+
+       <!--10 Get up and running in minutes. -->
+    <div class="hero-section">
+      <h1 class="hover-text">
+        Get up and running in <br />
+        minutes.
+      </h1>
+      <p class="hover-text">
+        Our powerful, easy-to-use marketing tools can help your<br />
+        business take off.
+      </p>
+      <button class="btn-white">Sign up for free</button>
+    </div>
+
+    <!--11. footer -->
+
+    <footer class="footer bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <!-- Logo -->
+          <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+            <img src="Img/logo.png" alt="Logo" height="40" />
+            <p class="mt-3 small text-muted">
+              © 2025 Your Company. All rights reserved.
+            </p>
+          </div>
+
+          <!-- Product Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Product</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Features</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Integrations</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >API</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Email Templates</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Email Marketing Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Email Marketing</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Agencies</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Retail</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Nonprofit</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Entertainment</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Publishing</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Technology</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Travel</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Get Started Column -->
+          <div class="col-6 col-md-2 mb-4">
+            <h5 class="fw-bold">Get Started</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Customers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Resources</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Email Academy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Support</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="col-6 col-md-3 mb-4">
+            <h5 class="fw-bold">Company</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Leadership</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Trust Center</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >In the news</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Sitemap</a
+                >
+              </li>
+              <li>
+                <a href="#" class="footer-link text-white text-decoration-none"
+                  >Modern Slavery Statement</a
+                >
+              </li>
+              <li><img src="" alt="" /></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+
+
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
